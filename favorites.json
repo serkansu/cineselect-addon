@@ -15478,6 +15478,38 @@
   ],
   "series": [
     {
+      "id": "tmdb133357",
+      "imdb": "tt15392100",
+      "title": "The Billion Dollar Code",
+      "year": "2021",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt15392100/img",
+      "imdbRating": 7.9,
+      "rt": 0,
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "directors": [],
+      "cast": [
+        "Leonard Scheicher",
+        "Marius Ahrendt",
+        "Mark Waschke"
+      ],
+      "writers": [],
+      "overview": "In 1990s Berlin, an artist and a hacker invented a new way to see the world. Years later, they reunite to sue Google for patent infringement on it.",
+      "comments": [
+        {
+          "text": "Çok beğendim, sormana gerek yok, direkt Watch Again (12 Ara).",
+          "watchedBy": "ss",
+          "date": "12/12/26",
+          "kaynak": "Serkan 12 Ara (Boris CC sohbeti)"
+        }
+      ],
+      "cineselectRating": 10001
+    },
+    {
       "id": "tmdb196322",
       "imdb": "tt19231492",
       "title": "Dark Matter",
