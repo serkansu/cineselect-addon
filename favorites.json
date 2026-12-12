@@ -1,6 +1,44 @@
 {
   "movies": [
     {
+      "id": "tmdb50348",
+      "imdb": "tt1189340",
+      "title": "The Lincoln Lawyer",
+      "year": "2011",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1189340/img",
+      "imdbRating": 7.3,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "directors": [
+        "Brad Furman"
+      ],
+      "cast": [
+        "Matthew McConaughey",
+        "Marisa Tomei",
+        "Ryan Phillippe"
+      ],
+      "writers": [
+        "John Romano",
+        "Michael Connelly"
+      ],
+      "overview": "A defense lawyer lands a case defending a wealthy realtor's son who is accused of raping a prostitute, but he genuinely believes his client to be innocent and intends to prove it.",
+      "comments": [
+        {
+          "text": "Beğendim; eski filmlerin kalitesi. Tekrar izlenecekler listesine girsin (Serkan 12 Ara).",
+          "watchedBy": "ss",
+          "date": "05/12/26",
+          "kaynak": "Sky JANUS 2026-12-05_17-50_chatgpt_SOS_lincoln-lawyer",
+          "tepki": "👍👍"
+        }
+      ],
+      "cineselectRating": 9495
+    },
+    {
       "id": "tmdb359940",
       "imdb": "tt5027774",
       "title": "Three Billboards Outside Ebbing, Missouri",
@@ -15439,6 +15477,41 @@
     }
   ],
   "series": [
+    {
+      "id": "tmdb196322",
+      "imdb": "tt19231492",
+      "title": "Dark Matter",
+      "year": "2024",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt19231492/img",
+      "imdbRating": 7.6,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "directors": [],
+      "cast": [
+        "Joel Edgerton",
+        "Jennifer Connelly",
+        "Alice Braga"
+      ],
+      "writers": [
+        "Blake Crouch"
+      ],
+      "overview": "A man is abducted into an alternate version of his life. Amid the mind-bending landscape of lives he could've lived, he embarks on a harrowing journey to get back to his true family and save them from a most terrifying foe: himself..",
+      "comments": [
+        {
+          "text": "İki sezonu bitirdim, 8.5/10; 'kesinlikle bayıldım' (12 Ara), Watch Again.",
+          "watchedBy": "ss",
+          "date": "07/12/26",
+          "kaynak": "Sky JANUS 2026-12-07_23-14 + Serkan 12 Ara",
+          "tepki": "👍👍👍"
+        }
+      ],
+      "cineselectRating": 10000
+    },
     {
       "imdb": "tt13623632",
       "imdbRating": 7.6,
