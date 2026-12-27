@@ -1,6 +1,43 @@
 {
   "movies": [
     {
+      "id": "tmdb1375441",
+      "imdb": "tt34206385",
+      "title": "Primetime",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt34206385/img",
+      "imdbRating": 7.0,
+      "rt": 0,
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Lance Oppenheim"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Merritt Wever",
+        "Skyler Gisondo"
+      ],
+      "writers": [
+        "Ajon Singh",
+        "Luke Dittrich"
+      ],
+      "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
+      "comments": [
+        {
+          "text": "İlk 5 dakikası bile Watch Again hak ediyor",
+          "watchedBy": "ss",
+          "date": "13/12/26",
+          "kaynak": "Skyler JANUS 2026-12-13_13-38_chatgpt_SOS_primetime"
+        }
+      ],
+      "cineselectRating": 9496
+    },
+    {
       "id": "tmdb50348",
       "imdb": "tt1189340",
       "title": "The Lincoln Lawyer",
